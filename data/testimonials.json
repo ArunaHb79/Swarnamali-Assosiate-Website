@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Nadeesha Perera",
+    "company": "Private Residential Client",
+    "projectType": "Residential Build",
+    "quote": "Their team kept the site organized, explained each stage clearly, and delivered a result that felt carefully managed from start to finish."
+  },
+  {
+    "name": "Ruwan Fernando",
+    "company": "Harbor Trade Holdings",
+    "projectType": "Commercial Development",
+    "quote": "Swarnamali Assosiate handled coordination with speed and discipline. Progress updates were clear, and the finishing quality stayed consistent throughout the project."
+  },
+  {
+    "name": "Dinithi Samarasinghe",
+    "company": "Regional Operations Partner",
+    "projectType": "Industrial Upgrade",
+    "quote": "We needed an upgrade plan that worked around ongoing operations. The team phased the work sensibly and responded well to changes on site."
+  }
+]

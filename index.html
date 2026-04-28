@@ -1,0 +1,427 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ── Security Headers ─────────────────────────────── -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               script-src 'self' https://cdn.jsdelivr.net;
+               style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net 'unsafe-inline';
+               font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net;
+               img-src 'self' https://images.unsplash.com data: blob:;
+               connect-src 'self';
+               object-src 'none';
+               base-uri 'self';" />
+
+    <title>Swarnamali Assosiate | Construction Company Sri Lanka</title>
+    <meta name="description" content="Swarnamali Assosiate — Sri Lanka's enterprise construction partner for residential, commercial, and infrastructure projects." />
+
+    <!-- ── Bootstrap 5.3 ─────────────────────────────────── -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous" />
+    <!-- ── Bootstrap Icons ───────────────────────────────── -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+          rel="stylesheet" crossorigin="anonymous" />
+    <!-- ── Google Fonts ──────────────────────────────────── -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+    <!-- ── Custom Styles ─────────────────────────────────── -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════════════════ NAVBAR ══════════════════════════ -->
+    <nav class="navbar navbar-expand-lg sa-navbar sticky-top" id="mainNavbar" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand sa-brand" href="#home">
+          <span class="sa-brand-mark">SA</span>
+          <span class="sa-brand-name">Swarnamali Assosiate</span>
+        </a>
+        <button class="navbar-toggler sa-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navContent"
+                aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navContent">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Clients</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn sa-btn-gold" href="#contact">Get in Touch</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main id="home">
+
+      <!-- ═══════════════════════════ HERO ═════════════════════════════ -->
+      <section class="sa-hero" aria-label="Hero">
+        <canvas id="particleCanvas" aria-hidden="true"></canvas>
+        <div class="sa-hero-bg" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1800&q=80&auto=format&fit=crop"
+               alt="" class="sa-hero-img" />
+          <div class="sa-hero-overlay"></div>
+        </div>
+        <div class="container sa-hero-content">
+          <div class="row align-items-end sa-hero-row">
+            <div class="col-lg-7 col-xl-6 reveal">
+              <p class="sa-eyebrow">Sri Lanka &middot; Construction &amp; Delivery</p>
+              <h1 class="sa-hero-title">Enterprise-grade construction.<br>Precise. Polished. Proven.</h1>
+              <p class="sa-hero-lead">From Colombo towers to regional infrastructure, we manage every build with corporate rigour, transparent governance, and finishing standards that hold up to the highest scrutiny.</p>
+              <div class="d-flex gap-3 flex-wrap">
+                <a class="btn sa-btn-gold btn-lg" href="#contact">Request a Consultation</a>
+                <a class="btn btn-outline-light btn-lg" href="#projects">View Portfolio</a>
+              </div>
+            </div>
+            <div class="col-lg-4 offset-lg-1 reveal delay-1 mt-5 mt-lg-0">
+              <div class="sa-stats-grid">
+                <div class="sa-stat-box">
+                  <strong><span class="sa-counter" data-target="120">0</span><span class="sa-stat-sup">+</span></strong>
+                  <p>Build phases delivered</p>
+                </div>
+                <div class="sa-stat-box">
+                  <strong><span class="sa-counter" data-target="14">0</span><span class="sa-stat-sup">yrs</span></strong>
+                  <p>Industry experience</p>
+                </div>
+                <div class="sa-stat-box">
+                  <strong><span class="sa-counter" data-target="9">0</span></strong>
+                  <p>Districts active</p>
+                </div>
+                <div class="sa-stat-box">
+                  <strong><span class="sa-counter" data-target="98">0</span><span class="sa-stat-sup">%</span></strong>
+                  <p>On-schedule completion</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sa-scroll-hint" aria-hidden="true"><span></span></div>
+      </section>
+
+      <!-- ═══════════════════════ MARQUEE BAND ══════════════════════════ -->
+      <div class="sa-marquee-band" aria-hidden="true">
+        <div class="sa-marquee-track">
+          <span>Residential Builds</span><span class="sa-dot">&middot;</span>
+          <span>Commercial Developments</span><span class="sa-dot">&middot;</span>
+          <span>Renovation &amp; Extensions</span><span class="sa-dot">&middot;</span>
+          <span>Infrastructure Support</span><span class="sa-dot">&middot;</span>
+          <span>Project Management</span><span class="sa-dot">&middot;</span>
+          <span>Fit-Out Coordination</span><span class="sa-dot">&middot;</span>
+          <span>Residential Builds</span><span class="sa-dot">&middot;</span>
+          <span>Commercial Developments</span><span class="sa-dot">&middot;</span>
+          <span>Renovation &amp; Extensions</span><span class="sa-dot">&middot;</span>
+          <span>Infrastructure Support</span><span class="sa-dot">&middot;</span>
+          <span>Project Management</span><span class="sa-dot">&middot;</span>
+          <span>Fit-Out Coordination</span><span class="sa-dot">&middot;</span>
+        </div>
+      </div>
+
+      <!-- ════════════════════════ ABOUT ════════════════════════════════ -->
+      <section id="about" class="sa-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5 reveal">
+              <div class="sa-about-img-wrap">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80&auto=format&fit=crop"
+                     alt="Construction planning meeting" class="img-fluid rounded-3 w-100" />
+                <div class="sa-about-badge">Trusted since 2010</div>
+              </div>
+            </div>
+            <div class="col-lg-6 offset-lg-1 reveal delay-1">
+              <p class="sa-eyebrow">About the Firm</p>
+              <h2>Built on discipline.<br>Delivered with precision.</h2>
+              <p class="sa-text-muted mt-3 mb-4">Swarnamali Assosiate operates at the intersection of corporate accountability and practical construction expertise. We partner with private clients, developers, and institutional stakeholders who demand clarity at every stage — from feasibility through final handover.</p>
+              <div class="sa-pillars">
+                <div class="sa-pillar">
+                  <span class="sa-pillar-icon"><i class="bi bi-shield-check"></i></span>
+                  <div>
+                    <strong>Governance-first planning</strong>
+                    <p>Structured milestones, clear cost control, and auditable progress reporting.</p>
+                  </div>
+                </div>
+                <div class="sa-pillar">
+                  <span class="sa-pillar-icon"><i class="bi bi-tree"></i></span>
+                  <div>
+                    <strong>Climate-aware execution</strong>
+                    <p>Material selections and methods engineered for Sri Lankan conditions.</p>
+                  </div>
+                </div>
+                <div class="sa-pillar">
+                  <span class="sa-pillar-icon"><i class="bi bi-award"></i></span>
+                  <div>
+                    <strong>Portfolio-quality finishing</strong>
+                    <p>Every handover is documented, photographed, and presented with precision.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════ SERVICES ══════════════════════════════ -->
+      <section id="services" class="sa-section sa-section-dark">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <p class="sa-eyebrow sa-eyebrow-light">Services</p>
+            <h2 class="text-white">What we deliver</h2>
+          </div>
+          <div class="row g-0 sa-service-grid reveal delay-1">
+            <div class="col-md-6 col-lg-4">
+              <div class="sa-service-card">
+                <span class="sa-svc-num">01</span>
+                <i class="bi bi-house-door sa-svc-icon"></i>
+                <h3>Residential</h3>
+                <p>Custom homes, apartments, and villa developments with precision sequencing.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="sa-service-card">
+                <span class="sa-svc-num">02</span>
+                <i class="bi bi-building sa-svc-icon"></i>
+                <h3>Commercial</h3>
+                <p>Office towers, retail centres, and mixed-use structures built to last.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="sa-service-card">
+                <span class="sa-svc-num">03</span>
+                <i class="bi bi-tools sa-svc-icon"></i>
+                <h3>Renovation</h3>
+                <p>Structural upgrades, interior reworks, and building expansions.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="sa-service-card">
+                <span class="sa-svc-num">04</span>
+                <i class="bi bi-clipboard-data sa-svc-icon"></i>
+                <h3>Project Control</h3>
+                <p>End-to-end scheduling, procurement, reporting, and quality oversight.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="sa-service-card">
+                <span class="sa-svc-num">05</span>
+                <i class="bi bi-geo-alt sa-svc-icon"></i>
+                <h3>Infrastructure</h3>
+                <p>Utility, road-adjacent, and community build execution support.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="sa-service-card">
+                <span class="sa-svc-num">06</span>
+                <i class="bi bi-gem sa-svc-icon"></i>
+                <h3>Fit-Out</h3>
+                <p>Interior packages, premium finishes, and handover-ready delivery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════ PROJECTS ══════════════════════════════ -->
+      <section id="projects" class="sa-section">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-end mb-5 reveal flex-wrap gap-3">
+            <div>
+              <p class="sa-eyebrow">Portfolio</p>
+              <h2>Selected projects</h2>
+            </div>
+            <a class="btn sa-btn-outline" href="#contact">Discuss a project</a>
+          </div>
+          <div id="projectGrid" class="row g-4" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════ PROCESS ═══════════════════════════════ -->
+      <section class="sa-section sa-section-muted">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5 reveal">
+            <div class="col-lg-6">
+              <p class="sa-eyebrow">How we work</p>
+              <h2>Four-stage delivery framework</h2>
+            </div>
+          </div>
+          <div class="row g-0 sa-process-row reveal delay-1">
+            <div class="col-md-6 col-lg-3">
+              <div class="sa-process-step">
+                <div class="sa-process-num-wrap"><span class="sa-process-num">01</span></div>
+                <h3>Consultation</h3>
+                <p>Frame goals, site constraints, and commercial priorities.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="sa-process-step">
+                <div class="sa-process-num-wrap"><span class="sa-process-num">02</span></div>
+                <h3>Planning</h3>
+                <p>Sequencing, procurement logic, and stakeholder milestone alignment.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="sa-process-step">
+                <div class="sa-process-num-wrap"><span class="sa-process-num">03</span></div>
+                <h3>Execution</h3>
+                <p>Active site management, quality gates, and rapid issue resolution.</p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="sa-process-step">
+                <div class="sa-process-num-wrap"><span class="sa-process-num">04</span></div>
+                <h3>Handover</h3>
+                <p>Inspections, documentation, and a portfolio-quality close-out package.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════ GALLERY ═══════════════════════════════ -->
+      <section id="gallery" class="sa-section">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <p class="sa-eyebrow">Site Gallery</p>
+            <h2>Work in progress</h2>
+          </div>
+          <div id="galleryGrid" class="row g-4" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════ TESTIMONIALS ══════════════════════════ -->
+      <section id="testimonials" class="sa-section sa-section-dark">
+        <div class="container">
+          <div class="text-center mb-5 reveal">
+            <p class="sa-eyebrow sa-eyebrow-light">Client Voice</p>
+            <h2 class="text-white">What our clients say</h2>
+          </div>
+          <div id="testimonialTrack" class="sa-testimonial-track" aria-live="polite"></div>
+          <div class="sa-testimonial-dots" id="testimonialDots"></div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════ CONTACT ═══════════════════════════════ -->
+      <section id="contact" class="sa-section">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-4 reveal">
+              <p class="sa-eyebrow">Contact</p>
+              <h2>Start your project consultation.</h2>
+              <p class="sa-text-muted mt-3 mb-4">Share your project scope, priorities, and timeline. Our team will respond within one business day with an initial assessment and recommended next steps.</p>
+              <div class="sa-contact-info">
+                <div class="sa-contact-item">
+                  <span class="sa-contact-icon"><i class="bi bi-telephone"></i></span>
+                  <div><strong>Phone</strong><p>+94 77 123 4567</p></div>
+                </div>
+                <div class="sa-contact-item">
+                  <span class="sa-contact-icon"><i class="bi bi-envelope"></i></span>
+                  <div><strong>Email</strong><p>info@swarnamaliassosiate.lk</p></div>
+                </div>
+                <div class="sa-contact-item">
+                  <span class="sa-contact-icon"><i class="bi bi-geo-alt"></i></span>
+                  <div><strong>Office</strong><p>Colombo, Sri Lanka</p></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 offset-lg-1 reveal delay-1">
+              <form id="contactForm" class="sa-contact-form" novalidate autocomplete="on">
+                <!-- Security: honeypot trap (hidden from real users) -->
+                <div class="sa-honeypot" aria-hidden="true">
+                  <label for="_hp">Do not fill this field</label>
+                  <input type="text" id="_hp" name="_hp" tabindex="-1" autocomplete="off" />
+                </div>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input id="name" name="name" type="text" class="form-control sa-input"
+                           placeholder="Enter your full name" required maxlength="100" autocomplete="name"
+                           aria-required="true" />
+                    <div class="invalid-feedback">Enter your full name to continue.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input id="email" name="email" type="email" class="form-control sa-input"
+                           placeholder="name@company.com" required maxlength="150" autocomplete="email"
+                           aria-required="true" />
+                    <div class="invalid-feedback">Enter a valid business or personal email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="service" class="form-label">Service <span class="text-danger" aria-hidden="true">*</span></label>
+                    <select id="service" name="service" class="form-select sa-input" required aria-required="true">
+                      <option value="">Choose a required service</option>
+                      <option value="residential">Residential Construction</option>
+                      <option value="commercial">Commercial Projects</option>
+                      <option value="renovation">Renovation and Extensions</option>
+                      <option value="pm">Project Management</option>
+                      <option value="infrastructure">Infrastructure Support</option>
+                      <option value="fitout">Fit-Out Coordination</option>
+                    </select>
+                    <div class="invalid-feedback">Select the service you need.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Project Brief <span class="text-danger" aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" class="form-control sa-input" rows="4"
+                              placeholder="Briefly describe your project, location, and timeline" required
+                              maxlength="1000" aria-required="true"></textarea>
+                    <div class="invalid-feedback">Provide a short project brief to continue.</div>
+                  </div>
+                  <div class="col-12">
+                    <button id="sendBtn" class="btn sa-btn-gold btn-lg" type="submit">
+                      <i class="bi bi-send me-2"></i>Send Enquiry
+                    </button>
+                  </div>
+                  <div class="col-12">
+                    <div id="formNote" class="sa-form-feedback" aria-live="polite" role="alert"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════════════════ FOOTER ══════════════════════════════ -->
+    <footer class="sa-footer" role="contentinfo">
+      <div class="container">
+        <div class="sa-footer-inner">
+          <a class="sa-footer-brand" href="#home" aria-label="Swarnamali Assosiate home">
+            <span class="sa-brand-mark sa-brand-mark-sm">SA</span>
+            <span class="sa-footer-brand-name">Swarnamali Assosiate</span>
+          </a>
+          <nav class="sa-footer-nav" aria-label="Footer navigation">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <p class="sa-footer-copy">&copy; 2026 Swarnamali Assosiate. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="sa-back-top" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- ── Bootstrap JS ──────────────────────────────────── -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

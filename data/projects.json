@@ -1,0 +1,29 @@
+﻿[
+  {
+    "title": "Lakefront Residences",
+    "location": "Colombo",
+    "category": "Residential",
+    "summary": "54-unit luxury apartment complex with lake-facing terraces and smart home integration.",
+    "tags": ["Residential", "High-rise", "Colombo"],
+    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900&q=80&auto=format&fit=crop",
+    "imageAlt": "Modern residential apartment complex"
+  },
+  {
+    "title": "Harbor View Offices",
+    "location": "Negombo",
+    "category": "Commercial",
+    "summary": "Six-storey mixed commercial complex with grade-A office floors and ground-level retail.",
+    "tags": ["Commercial", "Office", "Negombo"],
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=80&auto=format&fit=crop",
+    "imageAlt": "Modern office building exterior"
+  },
+  {
+    "title": "Regional Plant Upgrade",
+    "location": "Kurunegala",
+    "category": "Industrial",
+    "summary": "Full structural reinforcement and utility upgrade of an existing manufacturing facility.",
+    "tags": ["Industrial", "Renovation", "Kurunegala"],
+    "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80&auto=format&fit=crop",
+    "imageAlt": "Industrial construction site"
+  }
+]

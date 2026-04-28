@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Swarnamali Site",
+			"type": "shell",
+			"command": "php",
+			"args": [
+				"-S",
+				"localhost:5500",
+				"-t",
+				"."
+			],
+			"isBackground": true
+		}
+	]
+}

@@ -1,0 +1,9 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="36" fill="#F7EFE4"/>
+  <rect x="147" y="167" width="666" height="384" rx="28" fill="#FFF9F2" stroke="#2A4035" stroke-width="10"/>
+  <rect x="207" y="241" width="241" height="236" rx="18" fill="#EFE1CA"/>
+  <rect x="512" y="241" width="241" height="108" rx="18" fill="#D6B08A"/>
+  <rect x="512" y="369" width="241" height="108" rx="18" fill="#E8D6BE"/>
+  <circle cx="720" cy="154" r="44" fill="#B35C2E" fill-opacity="0.22"/>
+  <text x="91" y="95" fill="#2A4035" font-family="Arial, sans-serif" font-size="42" font-weight="700">Finishing Stage Demo</text>
+</svg>

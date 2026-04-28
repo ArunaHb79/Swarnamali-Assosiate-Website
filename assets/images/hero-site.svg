@@ -1,0 +1,18 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#F2E4CF"/>
+  <circle cx="973" cy="163" r="111" fill="#D7B38A" fill-opacity="0.55"/>
+  <circle cx="220" cy="181" r="146" fill="#C46834" fill-opacity="0.14"/>
+  <rect x="115" y="551" width="973" height="184" rx="28" fill="#E6D3B8"/>
+  <rect x="170" y="476" width="198" height="150" rx="18" fill="#F9F4EC" stroke="#2A4035" stroke-width="10"/>
+  <rect x="404" y="391" width="257" height="235" rx="18" fill="#FFF9F2" stroke="#2A4035" stroke-width="10"/>
+  <rect x="696" y="299" width="319" height="327" rx="18" fill="#FDF6EB" stroke="#2A4035" stroke-width="10"/>
+  <path d="M115 551H1088" stroke="#2A4035" stroke-width="12" stroke-linecap="round"/>
+  <path d="M404 451H661" stroke="#C46834" stroke-width="12" stroke-linecap="round"/>
+  <path d="M744 357H968" stroke="#C46834" stroke-width="12" stroke-linecap="round"/>
+  <path d="M791 241L956 241" stroke="#2A4035" stroke-width="16" stroke-linecap="round"/>
+  <path d="M874 241V299" stroke="#2A4035" stroke-width="16" stroke-linecap="round"/>
+  <path d="M331 314L507 184" stroke="#2A4035" stroke-width="18" stroke-linecap="round"/>
+  <path d="M507 184L643 302" stroke="#2A4035" stroke-width="18" stroke-linecap="round"/>
+  <text x="120" y="116" fill="#2A4035" font-family="Arial, sans-serif" font-size="52" font-weight="700">Demo Construction Visual</text>
+  <text x="121" y="170" fill="#6A6F68" font-family="Arial, sans-serif" font-size="28">Local placeholder artwork for the hero section</text>
+</svg>
